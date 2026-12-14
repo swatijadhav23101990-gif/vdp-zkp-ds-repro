@@ -1,0 +1,8 @@
+attack,effective_instances,instances_rejected_or_satisfied(honest)
+honest,100,100
+omit noise,64,64
+tampered noise value,100,100
+wrong aggregate,100,100
+smaller scale (b/10),64,64
+different dataset,100,100
+seed substitution,100,100

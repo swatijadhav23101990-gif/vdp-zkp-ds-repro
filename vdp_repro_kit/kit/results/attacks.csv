@@ -1,0 +1,13 @@
+attack,trials,effective,rejected,note
+honest release,120,120,0,accepted = 120
+omit noise (eta = 0),120,119,119,effective = output differs from honest output
+tampered noise value,120,120,120,"{""noise_equation"": 120}"
+wrong aggregate,120,120,120,"{""C_agg_mismatch"": 120}"
+smaller sensitivity (delta_f / 10),120,120,120,"{""noise_equation"": 120}"
+different dataset,120,120,120,"{""C_agg_mismatch"": 120}"
+seed substitution,120,120,120,"{""seed_commitment_mismatch"": 120}"
+replay of an accepted release (duplicate qid),120,120,120,re-randomised Groth16 proofs are not emulated; the duplicate-qid rule is what blocks them
+budget overrun (request beyond cap),120,120,120,charged at registration
+abort after beacon (no release by deadline),120,120,120,counted as slashed; budget stays spent
+"observer recovery, ORIGINAL draft design (public seed)",120,120,120,exact recovery of y_true in 120 of 120 trials
+"observer recovery, PROPOSED design (secret s_p)",120,120,119,mean abs error of best public guess = 132.6 (Laplace scale b = 100)

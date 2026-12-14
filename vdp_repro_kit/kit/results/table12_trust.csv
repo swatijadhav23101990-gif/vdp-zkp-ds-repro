@@ -1,0 +1,5 @@
+C_slash,min_honest_rounds,max_fraud_rate,trust_after_fraud
+0.15,3,1 per 4 rounds,0.676
+0.3,4,1 per 5 rounds,0.695
+0.5,5,1 per 6 rounds,0.695
+1.0,7,1 per 8 rounds,0.671
